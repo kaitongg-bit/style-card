@@ -1,0 +1,114 @@
+{
+  "$schema": "style-card@1",
+  "id": "giveon-lost-me-car-2022",
+  "name": "Lost Me · 车内冷蓝独白",
+  "created_at": "2026-05-22",
+  "source": {
+    "type": "mv",
+    "title": "GIVEON - Lost Me",
+    "year": 2022,
+    "director": "Salomon Ligthelm",
+    "cinematographer": "Ian Rigby",
+    "production_designer": "Brielle Hubert",
+    "url_or_path": "shotdeck reference: GIVEON Lost Me (2022) · interior car frame",
+    "frame_note": "副驾视角望向驾驶位男主侧颜，手扶方向盘，望向车窗外"
+  },
+  "subject": {
+    "primary": "年轻男性侧颜，半侧光面部，戴银色细链项链，米白翻领衬衫",
+    "secondary": ["手扶方向盘的右手", "车窗外虚化的街景"],
+    "placement": "主体位于画面右三分之一，目光向画面外（右）延伸",
+    "action_state": "静止驾驶状态，凝视车外，情绪内敛",
+    "wardrobe_styling": "米白翻领长袖衬衫、银色细链项链，发型短寸"
+  },
+  "color": {
+    "palette_hex": [
+      "#0d1620",
+      "#1a3548",
+      "#2f5e75",
+      "#345f4f",
+      "#557876",
+      "#7a8e91",
+      "#a8b6b3",
+      "#c7d2cd"
+    ],
+    "dominant": ["cyan-steel", "desaturated teal", "muted sage"],
+    "temperature": "cool",
+    "saturation": "desaturated",
+    "contrast": "medium",
+    "grading_style": "cool cyan-blue with desaturated greens, slight green-teal cast in midtones, clean steel highlights",
+    "estimated": true
+  },
+  "lighting": {
+    "quality": "soft",
+    "direction": ["side", "three-quarter front-left"],
+    "sources": ["overcast daylight through windshield and side window", "subtle bounce fill from car interior"],
+    "key_to_fill_ratio": "medium",
+    "mood": "naturalistic",
+    "time_of_day": "day",
+    "interior_exterior": "interior"
+  },
+  "camera": {
+    "aspect_ratio": "1.78",
+    "shot_size": "MCU",
+    "angle": "eye-level",
+    "lens_feel": "standard",
+    "depth_of_field": "shallow",
+    "focus_point": "主体侧颜与项链"
+  },
+  "format_texture": {
+    "format": "35mm film",
+    "grain": "fine",
+    "halation_bloom": true,
+    "vignette": "subtle",
+    "noise_artifacts": "胶片颗粒细腻，高光区轻微 halation"
+  },
+  "composition": {
+    "framing_rule": "rule-of-thirds + frame-within-frame",
+    "layers": "foreground+midground+background",
+    "leading_elements": "车窗框与车门内饰构成内框，引导视线聚焦主体侧颜；窗外街景以虚焦色块作背景层",
+    "negative_space": "画面左侧 30% 为暗部车内空间，作呼吸感"
+  },
+  "setting": {
+    "location_type": "interior classic car (副驾视角看驾驶位)",
+    "set_dressing": "复古车内饰，方向盘、车窗，整洁简约无杂物",
+    "era": "contemporary with classic car retro tone",
+    "weather": "overcast"
+  },
+  "aesthetic": {
+    "reference_styles": [
+      "Salomon Ligthelm signature",
+      "70s New Hollywood cool palette",
+      "Kodak Vision3 desaturated cool"
+    ],
+    "mood_keywords": [
+      "melancholy",
+      "introspective",
+      "isolated",
+      "restrained",
+      "lo-fi cinematic"
+    ],
+    "genre_tags": ["music video", "performance", "concept"]
+  },
+  "prompt_fragments": {
+    "dreamina_style_segment": "阴天柔和自然光从车窗右侧三分之四角度倾入，柔光勾勒侧颜，左侧车内暗部自然过渡；冷蓝去饱和电影色调，青蓝中间调与去饱和的灰绿，钢铁灰高光、深海军蓝阴影；中近景，主体置于画面右三分之一，浅景深聚焦面部与项链，1.78 球面镜头；35mm 胶film 细腻颗粒，轻微高光 halation，暗角克制；真人电影剧照质感，电影级调色。",
+    "chinese_six_layer": {
+      "画质锚定": "真人电影剧照质感，35mm 胶片，8K 超清",
+      "主体描述": "[在此填入主体]",
+      "环境空间": "经典老车副驾视角车内，前景车门内饰与方向盘，背景车窗外虚化的阴天街景",
+      "光影": "阴天柔和自然光从右侧三分之四角度透过车窗倾入，柔光勾勒侧颜，左侧暗部自然过渡，无人造光源",
+      "构图镜头": "中近景，主体置于画面右三分之一，1.78 球面镜头，浅景深聚焦面部，车窗与车门构成内框",
+      "画风锚定": "冷蓝去饱和电影色调，青蓝中间调，钢铁灰高光，深海军蓝阴影，胶片细腻颗粒，轻微高光 halation，电影级调色"
+    },
+    "video_style_line": "风格：35mm 胶片电影感 / 冷蓝去饱和色调 / 阴天自然侧窗光 / 安静内敛克制 / 1.78 球面 / 无背景音乐"
+  },
+  "tags": [
+    "car-interior",
+    "driving",
+    "window-light",
+    "necklace",
+    "collared-shirt",
+    "cool-blue",
+    "melancholy",
+    "music-video"
+  ]
+}

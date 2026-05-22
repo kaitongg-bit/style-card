@@ -1,0 +1,87 @@
+{
+  "$schema": "style-card@1",
+  "id": "",
+  "name": "",
+  "created_at": "",
+  "source": {
+    "type": "unknown",
+    "title": "",
+    "year": null,
+    "director": "",
+    "cinematographer": "",
+    "production_designer": "",
+    "url_or_path": "",
+    "frame_note": ""
+  },
+  "subject": {
+    "primary": "",
+    "secondary": [],
+    "placement": "",
+    "action_state": "",
+    "wardrobe_styling": ""
+  },
+  "color": {
+    "palette_hex": [],
+    "dominant": [],
+    "temperature": "neutral",
+    "saturation": "medium",
+    "contrast": "medium",
+    "grading_style": "",
+    "estimated": false
+  },
+  "lighting": {
+    "quality": "soft",
+    "direction": [],
+    "sources": [],
+    "key_to_fill_ratio": "medium",
+    "mood": "naturalistic",
+    "time_of_day": "unknown",
+    "interior_exterior": "interior"
+  },
+  "camera": {
+    "aspect_ratio": "",
+    "shot_size": "MS",
+    "angle": "eye-level",
+    "lens_feel": "standard",
+    "depth_of_field": "medium",
+    "focus_point": ""
+  },
+  "format_texture": {
+    "format": "digital",
+    "grain": "none",
+    "halation_bloom": false,
+    "vignette": "none",
+    "noise_artifacts": ""
+  },
+  "composition": {
+    "framing_rule": "",
+    "layers": "",
+    "leading_elements": "",
+    "negative_space": ""
+  },
+  "setting": {
+    "location_type": "",
+    "set_dressing": "",
+    "era": "",
+    "weather": ""
+  },
+  "aesthetic": {
+    "reference_styles": [],
+    "mood_keywords": [],
+    "genre_tags": []
+  },
+  "prompt_fragments": {
+    "dreamina_style_segment": "",
+    "chinese_six_layer": {
+      "画质锚定": "",
+      "主体描述": "[在此填入主体]",
+      "环境空间": "",
+      "光影": "",
+      "构图镜头": "",
+      "画风锚定": ""
+    },
+    "video_style_line": "",
+    "dreamina_full": ""
+  },
+  "tags": []
+}

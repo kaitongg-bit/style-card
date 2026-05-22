@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.log
+
+# 本地生成物，勿提交
+out_style_test/
+style-cards/
+*.png
+*.jpg
+*.jpeg
+*.webp
