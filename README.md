@@ -12,7 +12,7 @@
 ## 安装（Cursor Agent Skill）
 
 ```bash
-git clone https://github.com/<YOUR_USER>/style-card.git ~/.cursor/skills/style-card
+git clone https://github.com/kaitongg-bit/style-card.git 
 ```
 
 重启 Cursor 或新开对话后，Agent 会在你说「存风格」「保持这个风格」时自动加载。
