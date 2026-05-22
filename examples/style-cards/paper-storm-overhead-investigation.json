@@ -1,0 +1,135 @@
+{
+  "$schema": "style-card@1",
+  "id": "paper-storm-overhead-investigation",
+  "name": "Paper Storm · 俯拍档案漩涡",
+  "created_at": "2026-05-22",
+  "source": {
+    "type": "film",
+    "title": "",
+    "year": null,
+    "director": "",
+    "cinematographer": "",
+    "production_designer": "",
+    "url_or_path": "/Users/bytedance/.cursor/projects/Users-bytedance-clitest/assets/image-a3032faa-c2fe-41b1-b4b1-eb51c6c99597.png",
+    "frame_note": "俯拍鸟瞰，人物盘坐于扇形铺开的文件中央，纸箱档案盒环绕，实测画幅 790x324 ≈ 2.44:1，疑似 Fincher 系或东亚推理片调性"
+  },
+  "subject": {
+    "primary": "白衬衫人物（短深发），盘坐画面正中，双手伏案翻阅一份文件夹",
+    "secondary": [
+      "环形扇形铺开的数十张文件，每张可见黄色荧光笔标记/便利贴",
+      "周边一圈纸箱档案盒，部分敞口可见内部纸张"
+    ],
+    "placement": "主体精确居中，文件以放射状向四周扇形铺开",
+    "action_state": "静止伏案翻阅，专注内敛",
+    "wardrobe_styling": "白色衬衫，深色短发，无可见配饰"
+  },
+  "color": {
+    "palette_hex": [
+      "#1d2a2a",
+      "#2a3f3a",
+      "#3c5751",
+      "#486962",
+      "#6f827a",
+      "#b9b8a5",
+      "#d3d5c8",
+      "#c4a93d"
+    ],
+    "dominant": [
+      "deep mossy teal",
+      "cool desaturated cyan-green",
+      "off-white paper",
+      "highlighter yellow accent"
+    ],
+    "temperature": "cool",
+    "saturation": "desaturated",
+    "contrast": "medium",
+    "grading_style": "cool desaturated teal floor + neutral off-white paper midtones + isolated yellow highlighter accent; Fincher/Villeneuve cold-investigation grade",
+    "estimated": true
+  },
+  "lighting": {
+    "quality": "soft",
+    "direction": ["top"],
+    "sources": ["overhead ambient diffused light", "no visible practical sources"],
+    "key_to_fill_ratio": "medium",
+    "mood": "naturalistic",
+    "time_of_day": "unknown",
+    "interior_exterior": "interior"
+  },
+  "camera": {
+    "aspect_ratio": "2.39 (实测 2.44)",
+    "shot_size": "LS",
+    "angle": "overhead",
+    "lens_feel": "wide",
+    "depth_of_field": "deep",
+    "focus_point": "全幅清晰，无单点对焦，整体放射构图为视觉焦点"
+  },
+  "format_texture": {
+    "format": "35mm film",
+    "grain": "fine",
+    "halation_bloom": true,
+    "vignette": "subtle",
+    "noise_artifacts": "胶片细颗粒，纸张高光区轻微 halation"
+  },
+  "composition": {
+    "framing_rule": "radial symmetry + center",
+    "layers": "midground only (单一俯视平面，无传统前中后景)",
+    "leading_elements": "文件以放射扇形从主体向外铺开，构成视线引导漩涡；外圈纸箱形成自然边框",
+    "negative_space": "无明显负空间，画面被纸张密铺，节奏感来自纸张排布的疏密变化"
+  },
+  "setting": {
+    "location_type": "interior archive / storage room / cold case investigation space",
+    "set_dressing": "数十份带荧光笔标注的文件、便利贴、若干一次性饮品杯、敞口纸箱档案盒、硬面地板",
+    "era": "contemporary",
+    "weather": ""
+  },
+  "aesthetic": {
+    "reference_styles": [
+      "David Fincher · Zodiac",
+      "Denis Villeneuve · Prisoners",
+      "Bong Joon-ho · Memories of Murder",
+      "Park Chan-wook cold-investigation tone",
+      "Spotlight forensic procedural"
+    ],
+    "mood_keywords": [
+      "obsessive",
+      "methodical",
+      "isolated",
+      "claustrophobic",
+      "cold",
+      "forensic",
+      "restrained"
+    ],
+    "genre_tags": ["thriller", "mystery", "drama", "investigation", "procedural"]
+  },
+  "prompt_fragments": {
+    "dreamina_style_segment": "顶部柔和环境光均匀洒下，无明显方向感，整体明度压抑克制；冷调去饱和电影色调，深青墨绿主色调，钢蓝阴影，奶白与米黄高光，黄色荧光笔/便利贴作唯一点缀色；正俯拍鸟瞰视角，2.39 anamorphic 宽幅，深景深全幅清晰，对称放射状构图；35mm 胶片细腻颗粒，高光区轻微 halation，暗角克制；真人电影剧照质感，冷静、压抑、强迫症式的取证氛围。",
+    "chinese_six_layer": {
+      "画质锚定": "真人电影剧照质感，35mm 胶片，8K 超清",
+      "主体描述": "[在此填入主体]",
+      "环境空间": "室内档案/储物空间，硬面深青墨绿地板，周边一圈纸箱档案盒，地面密铺数十张带黄色荧光笔标记与便利贴的文件",
+      "光影": "顶部柔和环境光均匀洒下，无明显方向感，无可见 practical 光源，整体明度压抑克制",
+      "构图镜头": "正俯拍鸟瞰视角，主体居中，文件以放射状扇形铺开，2.39 anamorphic 宽幅，广角深景深全幅清晰",
+      "画风锚定": "冷调去饱和电影色调，深青墨绿主色，钢蓝阴影，黄色荧光点缀，胶片颗粒细腻，轻微 halation，电影级调色"
+    },
+    "video_style_line": "风格：35mm 胶片电影感 / 冷青墨绿去饱和 / 顶部环境光 / 俯拍鸟瞰 / 2.39 anamorphic / 强迫症取证氛围 / 无背景音乐",
+    "dreamina_full": "顶部柔和环境光均匀洒下，无明显方向感，无可见 practical 光源，光质 soft，主光方向 top，明暗比 medium，整体明暗情绪 naturalistic，内景；冷调去饱和电影色调，主色调 deep mossy teal、cool desaturated cyan-green、off-white paper、highlighter yellow accent，色温 cool，饱和度 desaturated，对比度 medium，调色风格 cool desaturated teal floor + neutral off-white paper midtones + isolated yellow highlighter accent，Fincher/Villeneuve cold-investigation grade；正俯拍鸟瞰视角，构图法则 radial symmetry + center，景深层次 midground only，视觉引导 文件以放射扇形从主体向外铺开构成视线漩涡、外圈纸箱形成自然边框，景别 LS，镜头感 wide，景深 deep，焦点全幅清晰，画幅 2.39 anamorphic；35mm film 拍摄，颗粒 fine，高光区轻微 halation，暗角 subtle；导演气质参照 David Fincher·Zodiac / Denis Villeneuve·Prisoners / Bong Joon-ho·Memories of Murder，情绪基调 obsessive、methodical、isolated、claustrophobic、cold、forensic、restrained，类型 thriller、mystery、investigation；室内档案/储物空间，硬面深青墨绿地板，周边纸箱档案盒，地面密铺带黄色荧光笔与便利贴的文件；真人电影剧照质感，冷静压抑强迫症式取证氛围，电影级调色"
+  },
+  "user_simple": {
+    "display_name": "冷青档案",
+    "one_line": "俯拍对称、深青墨绿地板、黄色便利贴点缀，Fincher 式冷静取证氛围",
+    "keep_style_phrase": "保持「冷青档案」的视觉风格",
+    "default_ratio": "21:9"
+  },
+  "tags": [
+    "overhead",
+    "top-down",
+    "paper-storm",
+    "investigation",
+    "obsession",
+    "archive",
+    "cold-teal",
+    "yellow-highlight",
+    "cinematic-2.39",
+    "radial-symmetry"
+  ]
+}

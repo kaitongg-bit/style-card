@@ -4,9 +4,9 @@ __pycache__/
 .env
 *.log
 
-# 本地生成物，勿提交
-out_style_test/
-style-cards/
+# 本地生成物，勿提交（仅忽略仓库根目录用户自建卡，不忽略 examples/style-cards/）
+/out_style_test/
+/style-cards/
 *.png
 *.jpg
 *.jpeg

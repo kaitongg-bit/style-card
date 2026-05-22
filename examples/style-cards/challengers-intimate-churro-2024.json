@@ -1,0 +1,133 @@
+{
+  "$schema": "style-card@1",
+  "id": "challengers-intimate-churro-2024",
+  "name": "Challengers · 亲密分食",
+  "created_at": "2026-05-22",
+  "source": {
+    "type": "film",
+    "title": "Challengers",
+    "year": 2024,
+    "director": "Luca Guadagnino",
+    "cinematographer": "",
+    "production_designer": "",
+    "url_or_path": "/Users/bytedance/.cursor/projects/Users-bytedance-clitest/assets/image-32552c9e-e843-40b0-80b6-8cbcad91f080.png",
+    "frame_note": "两位年轻男性近距离面对面分食一支西班牙油条，食堂/休息室大窗背景，实测 1024x521 ≈ 1.97:1"
+  },
+  "subject": {
+    "primary": "两位年轻男性近距离面对面，共同分享一支西班牙油条，面部相距仅数厘米",
+    "secondary": [
+      "左侧：深色卷发，白色圆领T恤",
+      "右侧：金色短发，红色棒球帽反戴，红色T恤"
+    ],
+    "placement": "双人居中对称，头部与肩部占满画面，侧面/半侧面相对",
+    "action_state": "专注彼此与食物，紧张而亲密的凝视",
+    "wardrobe_styling": "极简运动休闲：白T + 红帽红T，无多余配饰"
+  },
+  "color": {
+    "palette_hex": [
+      "#2a3538",
+      "#4a5c5e",
+      "#8a9a96",
+      "#c8d0cc",
+      "#e8ebe8",
+      "#d4382a",
+      "#b82e28",
+      "#f5f3ef"
+    ],
+    "dominant": [
+      "muted cool grey-green",
+      "crisp white",
+      "bold sports red"
+    ],
+    "temperature": "neutral",
+    "saturation": "medium",
+    "contrast": "medium",
+    "grading_style": "clean contemporary film grade, subtle teal-green in shadows and midtones, natural skin with cinematic lift, red accent pop against neutral background",
+    "estimated": true
+  },
+  "lighting": {
+    "quality": "soft",
+    "direction": ["front", "top"],
+    "sources": ["large window daylight", "diffused indoor overhead"],
+    "key_to_fill_ratio": "low",
+    "mood": "high-key",
+    "time_of_day": "day",
+    "interior_exterior": "interior"
+  },
+  "camera": {
+    "aspect_ratio": "1.97 (实测，近 2:1 宽幅)",
+    "shot_size": "MCU",
+    "angle": "eye-level",
+    "lens_feel": "standard",
+    "depth_of_field": "shallow",
+    "focus_point": "双人面部与共享食物清晰，背景柔焦"
+  },
+  "format_texture": {
+    "format": "35mm film",
+    "grain": "fine",
+    "halation_bloom": false,
+    "vignette": "none",
+    "noise_artifacts": "干净通透的数字胶片质感，皮肤纹理自然"
+  },
+  "composition": {
+    "framing_rule": "center symmetry + tight two-shot",
+    "layers": "foreground+background",
+    "leading_elements": "两人视线与油条构成三角视觉焦点，面部间距制造张力",
+    "negative_space": "极少，画面被双人填满，背景仅作呼吸"
+  },
+  "setting": {
+    "location_type": "interior cafeteria / lounge with large windows",
+    "set_dressing": "白色吊顶板、大窗户外绿植虚化、远处红色建筑结构点缀",
+    "era": "contemporary",
+    "weather": "clear daylight outside"
+  },
+  "aesthetic": {
+    "reference_styles": [
+      "Luca Guadagnino",
+      "Challengers 2024",
+      "intimate sports drama",
+      "contemporary American indie cinema"
+    ],
+    "mood_keywords": [
+      "intimate",
+      "charged",
+      "voyeuristic",
+      "sensory",
+      "youthful",
+      "tense",
+      "tactile"
+    ],
+    "genre_tags": ["drama", "sports", "romance", "character study"]
+  },
+  "prompt_fragments": {
+    "dreamina_style_segment": "柔和漫射自然室内光，大窗日光均匀照亮面部，无硬阴影，整体高调明亮；干净当代电影调色，阴影与中间调微偏青绿，肤色自然通透，红帽红T与白色T恤在灰绿背景中鲜明跳出；平视中近景双人特写，浅景深背景柔焦，对称面对面构图；35mm胶片细腻质感，皮肤毛孔真实；Luca Guadagnino式亲密窥视感，情绪张力克制而浓烈。",
+    "chinese_six_layer": {
+      "画质锚定": "真人电影剧照质感，35mm胶片，8K超清，干净通透",
+      "主体描述": "[在此填入主体]",
+      "环境空间": "明亮现代室内食堂或休息室，白色吊顶，大窗户外绿植虚化，远处红色建筑结构点缀",
+      "光影": "柔和漫射自然室内光，大窗日光均匀照亮，无硬阴影，高调明亮",
+      "构图镜头": "平视中近景双人特写，面对面居中对称，浅景深背景柔焦，宽幅横构图",
+      "画风锚定": "干净当代电影调色，阴影微偏青绿，红白色块对比，Luca Guadagnino亲密张力，电影级调色"
+    },
+    "video_style_line": "风格：35mm当代电影感 / 干净自然高调光 / 阴影微偏青绿 / 亲密双人特写 / 浅景深 / Luca Guadagnino 张力 / 无背景音乐",
+    "dreamina_full": ""
+  },
+  "user_simple": {
+    "display_name": "亲密分食",
+    "one_line": "食堂高调柔光、干净青绿阴影、红帽红T点睛，双人近距离特写，Guadagnino 亲密张力",
+    "keep_style_phrase": "保持「亲密分食」的视觉风格",
+    "default_ratio": "16:9"
+  },
+  "tags": [
+    "two-shot",
+    "intimate",
+    "churro",
+    "sports-drama",
+    "guadagnino",
+    "shallow-dof",
+    "high-key",
+    "red-accent",
+    "cafeteria",
+    "youth"
+  ]
+}
